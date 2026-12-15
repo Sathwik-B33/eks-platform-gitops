@@ -8,7 +8,7 @@ spec:
       enabled: true
     background:
       enabled: true
-  validationActions: [Audit]
+  validationActions: [Deny]
   matchConstraints:
     resourceRules:
       - apiGroups: [""]
