@@ -15,14 +15,14 @@ spec:
       serviceAccountName: rag-service
       containers:
         - name: rag-service
-          image: 261209248142.dkr.ecr.us-east-1.amazonaws.com/rag-service:<TAG>
+          image: 261209248142.dkr.ecr.us-east-1.amazonaws.com/rag-service:9b38a91
           ports:
             - containerPort: 8080
           env:
             - name: AWS_REGION
               value: us-east-1
             - name: CHAT_MODEL_ID
-              value: "<PROFILE_ID>"
+              value: "us.amazon.nova-micro-v1:0"
           readinessProbe:
             httpGet:
               path: /healthz
