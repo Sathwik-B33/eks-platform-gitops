@@ -15,7 +15,7 @@ spec:
       serviceAccountName: rag-service
       containers:
         - name: rag-service
-          image: 261209248142.dkr.ecr.us-east-1.amazonaws.com/rag-service:965095b
+          image: 261209248142.dkr.ecr.us-east-1.amazonaws.com/rag-service:edb4bec
           ports:
             - containerPort: 8080
           env:
